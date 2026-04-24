@@ -1,0 +1,12 @@
+{
+  "name": "bfhl-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node backend/index.js",
+    "dev": "cd backend && npm run dev"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
